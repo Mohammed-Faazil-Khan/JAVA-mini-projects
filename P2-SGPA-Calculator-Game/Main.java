@@ -1,6 +1,9 @@
 import java.util.Scanner;
 
 public class Main {
+    static double calculateSGPA(double totalWeightedPoints, double sumOfCredits) {
+        return totalWeightedPoints / sumOfCredits;
+    }
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter the number of subjects: ");
@@ -40,7 +43,7 @@ public class Main {
             sumOfCredits += credit;
         }
 
-        double sgpa = totalWeightedPoints / sumOfCredits;
+        double sgpa = calculateSGPA(totalWeightedPoints, sumOfCredits);
         System.out.printf("SGPA: %.2f%n", sgpa);
         scanner.close();
     }
